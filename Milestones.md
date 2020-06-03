@@ -29,11 +29,6 @@
 #### Checklist
 - Submissions
 	- [ ] **June 4:** Group plan due
-	- 
-- Milestones checklist
-	- [x] Meet other members and establish a repository and group communication
-	- [ ] Get AVC robot working on each member's laptop
-	- [x] Project files
 
 #### Milestones
 - 
