@@ -1,7 +1,7 @@
 # Milestones and Weekly Discussions page
 Write about what milestones we should set and discuss project additions here
 
-## Week 8 - Start
+## Week 8 (25 May - 31 May) - Start
 #### Events
 - Lectures 14-16
 
@@ -16,7 +16,7 @@ Write about what milestones we should set and discuss project additions here
 
 
 
-## Week 9 - AVC Code Core
+## Week 9 (1 June - 7 June) - AVC Code Core
 #### Events
 - June 4 
 	- Lecture 17
@@ -26,7 +26,7 @@ Write about what milestones we should set and discuss project additions here
 - 
 
 
-## Week 10 - AVC Code Completion
+## Week 10 (8 June - 14 June) - AVC Code Completion
 #### Events
 - 
 
@@ -35,7 +35,7 @@ Write about what milestones we should set and discuss project additions here
 - 
 
 
-## Week 11 - Hand in
+## Week 11 (15 June - 21 June) - Hand in
 #### Events
 - 
 
@@ -43,7 +43,7 @@ Write about what milestones we should set and discuss project additions here
 #### Milestones
 - 
 
-## Week 12 - Final Week
+## Week 12 (22 June - 28 June) - Final Week
 #### Events
 - 
 
