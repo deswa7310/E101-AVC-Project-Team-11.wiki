@@ -1,12 +1,12 @@
 # Milestones and Weekly Discussions Page
 Write about what milestones we should set and discuss project additions here. When discussing, please add name so we know who is making the suggestion
 
-## Week 8 (25 May - 31 May) - Start
-#### Events
+## Week 8 (25 May - 31 May) - Start:
+#### Events:
 * Lectures 14-16
 
 
-#### Milestones
+#### Milestones:
 * Meet other members and establish a repository and group communication
 * Get AVC robot working on each member's laptop
 * Create project files
@@ -16,63 +16,83 @@ Write about what milestones we should set and discuss project additions here. Wh
    * Upload needed libraries and code for robot and server
 
 
-#### No discussions as section was created after week 8
+#### No discussions as section was created after week 8.
 
-## Week 9 (1 June - 7 June) - AVC Code Core
-#### Events
+## Week 9 (1 June - 7 June):
+#### Events:
 * June 4:
   * Lecture 17
   * Project Plan/Milestones due
 
 
-#### Milestones
-* Upload AVC code to repository
-* Start (and maybe complete) core code
-* Get github fully working
+#### Milestones:
+* By June 7 (Sunday):
+  * Ensure everyone can run AVC programs.
+  * Upload AVC code to repository.
+  * Get GitHub fully working.
+  * Draft a design for core code.
+  * Make a start on core code (maybe complete it).
+  * Document weekly progress.
 
 
-#### Discussions
-* I'm going to upload templates for the individual reports if anyone wants them. Just as a heads up, they'll be using Office formats
+#### Discussions:
+* I'm going to upload templates for the individual reports if anyone wants them. Just as a heads up, they'll be using Office formats. - Tristan
+* Remember guys, we need to document every single time we do any work into a spreadsheet as part of our individual report. Tristan will hopefully make this easy for us with his template but DO NOT LEAVE DOCUMENTATION TO THE LAST DAY. We will be marked down for dishonesty and procrastination. - John
 
-## Week 10 (8 June - 14 June) - AVC Code Completion
-#### Events
+
+## Week 10 (8 June - 14 June):
+#### Events:
 * June 12:
   * Team Log is checked for weekly discussions of progress.
 
+#### Milestones:
+* By June 10 (Wednesday):
+  * Finish core code so it is functional.
+* By June 12 (Friday):
+  * Fully debug and optimise core code.
+  * Draft completion code.
+  * Make start on completion code.
+  * Document weekly progress.
 
-#### Milestones
+
+#### Discussions:
 * 
 
-
-#### Discussions
-* 
-
-## Week 11 (15 June - 21 June) - Hand in
-#### Events
+## Week 11 (15 June - 21 June) - Code Hand In:
+#### Events:
 * June 19:
   * AVC Code is due.
   * Team Log is checked for weekly discussions of progress.
 
-#### Milestones
+#### Milestones:
+* By June 17 (Wednesday):
+  * Finish completion code so it is functional.
+  * Decide whether to attempt challenge code or not (if completion still requires optimisation).
+* By June 19 (Friday):
+  * Fully debug and optimise completion code.
+  * Add way for user to choose which code to use (core/completion/challenge?).
+  * Submit code.
+  * Document weekly progress.
+
+
+#### Discussions:
 * 
 
 
-#### Discussions
-* 
-
-
-## Week 12 (22 June - 28 June) - Final Week
-#### Events
+## Week 12 (22 June - 28 June) - Report Hand In / Final Week:
+#### Events:
 * June 22 - 23:
   * AVC robots are tested in Lab A.
 * June 24:
   * AVC Reports are due.
 
 
-#### Milestones
-* 
+#### Milestones:
+* By June 22 (Monday):
+  * Fully plan out reports and do bulk of them.
+  * Check to make sure others know what they are doing.
 
 
-#### Discussions
+#### Discussions:
 * 
 
