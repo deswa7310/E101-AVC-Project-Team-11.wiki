@@ -91,6 +91,9 @@ Write about what milestones we should set and discuss project additions here. Wh
 * By June 22 (Monday):
   * Fully plan out reports and do bulk of them.
   * Check to make sure others know what they are doing.
+* By June 24 (Wednesday):
+  * Finalise reports.
+  * Submit reports.
 
 
 #### Discussions:
