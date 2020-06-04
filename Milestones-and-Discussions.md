@@ -38,6 +38,7 @@ Write about what milestones we should set and discuss project additions here. Wh
 #### Discussions:
 * I'm going to upload templates for the individual reports if anyone wants them. Just as a heads up, they'll be using Office formats. - Tristan
 * Remember guys, we need to document every single time we do any work into a spreadsheet as part of our individual report. Tristan will hopefully make this easy for us with his template but DO NOT LEAVE DOCUMENTATION TO THE LAST DAY. We will be marked down for dishonesty and procrastination. - John
+* Whoever has the robot and all makefiles working, please upload to the code page. I'd also appreciate it if you can provide a step by step, but it's not needed - Tristan
 
 
 ## Week 10 (8 June - 14 June):
