@@ -26,11 +26,13 @@ Write about what milestones we should set and discuss project additions here. Wh
 
 
 #### Milestones
-*
+* Upload AVC code to repository
+* Start (and maybe complete) core code
+* Get github fully working
 
 
 #### Discussions
-* 
+* I'm going to upload templates for the individual reports if anyone wants them. Just as a heads up, they'll be using Office formats
 
 ## Week 10 (8 June - 14 June) - AVC Code Completion
 #### Events
