@@ -16,9 +16,9 @@ Write about what milestones we should set and discuss project additions here
 
 ## Week 9 (1 June - 7 June) - AVC Code Core
 #### Events
-- June 4:
-	- Lecture 17
-	- Project Plan/Milestones due
+* June 4:
+  * Lecture 17
+  * Project Plan/Milestones due
 
 #### Milestones
 - 
