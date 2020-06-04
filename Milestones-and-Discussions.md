@@ -26,8 +26,8 @@ Write about what milestones we should set and discuss project additions here
 
 ## Week 10 (8 June - 14 June) - AVC Code Completion
 #### Events
-- June 12:
-        - Team Log is checked for weekly discussions of progress.
+* June 12:
+  * Team Log is checked for weekly discussions of progress.
 
 #### Milestones
 - 
@@ -35,19 +35,19 @@ Write about what milestones we should set and discuss project additions here
 
 ## Week 11 (15 June - 21 June) - Hand in
 #### Events
-- June 19:
-        - AVC Code is due.
-        - Team Log is checked for weekly discussions of progress.
+* June 19:
+  * AVC Code is due.
+  * Team Log is checked for weekly discussions of progress.
 
 #### Milestones
 - 
 
 ## Week 12 (22 June - 28 June) - Final Week
 #### Events
-- June 22 - 23:
-        - AVC robots are tested in Lab A.
-- June 24:
-        - AVC Reports are due.
+* June 22 - 23:
+  * AVC robots are tested in Lab A.
+* June 24:
+  * AVC Reports are due.
 
 #### Milestones
 - 
