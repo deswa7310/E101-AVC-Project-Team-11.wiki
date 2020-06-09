@@ -40,6 +40,7 @@ Write about what milestones we should set and discuss project additions here. Wh
 * Remember guys, we need to document every single time we do any work into a spreadsheet as part of our individual report. Tristan will hopefully make this easy for us with his template but DO NOT LEAVE DOCUMENTATION TO THE LAST DAY. We will be marked down for dishonesty and procrastination. - John
 * Whoever has the robot and all makefiles working, please upload to the code page. I'd also appreciate it if you can provide a step by step, but it's not needed - Tristan
 * I've uploaded the AVC server and robot files (included in the one AVC file). Read my comment for all the requirements I can remember are needed for it to work. If you need help on making Geany use makefiles or any other problems, please ask here (along with on the discord) so markers know we're having discussions. - John
+* I've added instructions on how to get SFML and makefiles working on windows. I've also added some common problems which may arise when trying to get it to work - Jayen 
 
 
 ## Week 10 (8 June - 14 June):
