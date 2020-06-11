@@ -65,11 +65,6 @@ Write about what milestones we should set
   * Submit code.
   * Document weekly progress.
 
-
-#### Discussions:
-* 
-
-
 ## Week 12 (22 June - 28 June) - Report Hand In / Final Week:
 #### Events:
 * June 22 - 23:
