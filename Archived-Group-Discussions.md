@@ -7,7 +7,7 @@
 
 
 # Week 10
-
+* Sorry for the huge gap of inactivity guys, just had to catch up with all my assignments and lectures and had a lot going on irl. But I'm back and ready to crush this project. Once Jayen has the base code up we should all check over it to see if we can optimise it in any way. - **John**
 
 # Week 11
 
